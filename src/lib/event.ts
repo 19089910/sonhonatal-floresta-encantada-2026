@@ -1,0 +1,17 @@
+export const event = {
+  name: "Um Sonho de Natal",
+  theme: "Floresta Encantada",
+  startDay: 18,
+  endDay: 27,
+  excludedDays: [24],
+  month: "dezembro",
+  weekdaySessions: [20],
+  weekendSessions: [17, 20],
+  admissionPrice: 0,
+  parkingPrice: 0,
+  address: "Av. Autaz Mirim, 7761",
+  organizer: "Nova Igreja Batista Grande Circular",
+  phone: "(92) 99372-2772",
+  whatsapp: "https://wa.me/5592993722772?text=Ol%C3%A1!%20Gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20Um%20Sonho%20de%20Natal.",
+  maps: "https://www.google.com/maps/search/?api=1&query=Nova+Igreja+Batista+Grande+Circular+Av+Autaz+Mirim+7761+Manaus",
+};
