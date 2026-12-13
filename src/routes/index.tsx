@@ -392,7 +392,7 @@ function Index() {
             <MessageCircle className="size-3.5" /> Informações: {event.phone}
           </a>
           <a
-            href="https://www.nibgrandecircular.com"
+            href="https://www.nibgrandecircular.com.br"
             target="_blank"
             rel="noreferrer"
             className="opacity-60 hover:opacity-100"
